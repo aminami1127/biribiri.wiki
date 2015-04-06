@@ -1,1 +1,1 @@
-Welcome to the biribiri wiki!
+[facebook](https://github.com/aminami1127/biribiri/wiki/facebook)
