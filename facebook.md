@@ -1,0 +1,1 @@
+[facebook広告について](https://www.facebook.com/help/318171828273417/)
