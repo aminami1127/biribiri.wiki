@@ -2,4 +2,4 @@
 
 * [広告の種類と作成方法](http://www.social-recruiting.jp/archives/5679)
 
-* [料金と費用](http://markehack.jp/facebook-ad-rate)
+* [料金体系・費用](http://markehack.jp/facebook-ad-rate)
